@@ -1,0 +1,10 @@
+import cv2
+
+img = cv2.imread("Screenshot 2025-08-15 124702.png")
+
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+
+blur = cv2.GaussianBlur(gray, (7, 7), 0)
+
+cv2.imwrite("blurred_image.png", blur)
+print("Blurred image saved as blurred_image.png")
